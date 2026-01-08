@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ABCEmployeeMVC/ABCEmployeeMVC.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+</Solution>
